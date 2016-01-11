@@ -4,4 +4,4 @@ This will be home to the online RNG for FE8 (and more) Random Reclass challenges
 
 
 ### Updates
-> ###### - 1/11/2016 - A repo is born and files uploaded! :smile: 
+> ###### - 1/11/2016 / 3:19 PM - A repo is born and files uploaded! :smile: 
